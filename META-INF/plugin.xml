@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.villains.intelij.plugin.newoceantheme</id>
     <name>Deep Ocean Theme</name>
-    <version>1.4.0</version>
+    <version>1.5</version>
     <vendor email="kotofey.web@gmail.com" url="https://github.com/KostyaSafonov/DeepOceanTheme">Kostya Safonov</vendor>
 
     <description>
@@ -11,13 +11,6 @@
             <body>
               <p>Just a beautiful dark theme for JetBrains IDE's.</p>
               <br>
-              <p>
-                <img
-                  src="https://raw.githubusercontent.com/kotofeyweb/NewOceanTheme-IntelliJ/main/NewOcean/screenshot_-_combined.png"
-                  alt="Code example"
-                  width="450"
-                >
-              </p>
             </body>
           </html>
         ]]>
@@ -25,6 +18,11 @@
 
     <change-notes>
         <![CDATA[
+          <h2>2025.09.06 (v1.5)</h2>
+          <ul>
+            <li>Makes the overall color scheme even more contrasting.</li>
+          </ul>
+          
           <h2>2025.05.09 (v1.4.0)</h2>
           <ul>
             <li>Makes the background colors slightly darker.</li>
