@@ -17,13 +17,14 @@
     <option name="ADDED_LINES_COLOR" value="174E26" />
     <option name="ANNOTATIONS_COLOR" value="4C4C50" />
     <option name="CARET_COLOR" value="00B6C4" />
-    <option name="CARET_ROW_COLOR" value="0B161D" />
+    <option name="CARET_ROW_COLOR" value="0A1318" />
     <option name="CONSOLE_BACKGROUND_KEY" value="152025" />
     <option name="DELETED_LINES_COLOR" value="80202B" />
     <option name="DIFF_SEPARATORS_BACKGROUND" value="22343D" />
     <option name="DIFF_SEPARATORS_TOP_BORDER" value="1B262B" />
     <option name="DIFF_SEPARATOR_WAVE" value="475B64" />
     <option name="DOCUMENTATION_COLOR" value="1F2E38" />
+    <option name="EDITOR_GUTTER_BACKGROUND" value="" />
     <option name="FILESTATUS_ADDED" value="80D8D1" />
     <option name="FILESTATUS_COPIED" value="80D8D1" />
     <option name="FILESTATUS_DELETED" value="808080" />
@@ -62,7 +63,7 @@
     <option name="RIGHT_MARGIN_COLOR" value="1A2D34" />
     <option name="SELECTED_INDENT_GUIDE" value="3C5066" />
     <option name="SELECTED_TEARLINE_COLOR" value="096880" />
-    <option name="SELECTION_BACKGROUND" value="24333D" />
+    <option name="SELECTION_BACKGROUND" value="2C3F4B" />
     <option name="SEPARATOR_BELOW_COLOR" value="3B4950" />
     <option name="SOFT_WRAP_SIGN_COLOR" value="3B4A57" />
     <option name="ScrollBar.Mac.Transparent.hoverThumbBorderColor" value="6C8795D4" />
@@ -325,11 +326,6 @@
         <option name="EFFECT_TYPE" value="5" />
       </value>
     </option>
-    <option name="CSS.BRACES">
-      <value>
-        <option name="FOREGROUND" value="44a4b3" />
-      </value>
-    </option>
     <option name="CSS.CLASS_NAME">
       <value>
         <option name="FOREGROUND" value="efaeef" />
@@ -338,12 +334,12 @@
     </option>
     <option name="CSS.COLOR">
       <value>
-        <option name="FOREGROUND" value="68d2d2" />
+        <option name="FOREGROUND" value="51c5c5" />
       </value>
     </option>
     <option name="CSS.FUNCTION">
       <value>
-        <option name="FOREGROUND" value="9de0fc" />
+        <option name="FOREGROUND" value="68caff" />
         <option name="EFFECT_COLOR" value="47678e" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
@@ -355,12 +351,12 @@
     </option>
     <option name="CSS.IDENT">
       <value>
-        <option name="FOREGROUND" value="e4c16c" />
+        <option name="FOREGROUND" value="e7d175" />
       </value>
     </option>
     <option name="CSS.IMPORTANT">
       <value>
-        <option name="FOREGROUND" value="e2725a" />
+        <option name="FOREGROUND" value="ff787d" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -374,7 +370,7 @@
     </option>
     <option name="CSS.PROPERTY_NAME">
       <value>
-        <option name="FOREGROUND" value="e4c16c" />
+        <option name="FOREGROUND" value="e7d175" />
       </value>
     </option>
     <option name="CSS.PROPERTY_VALUE">
@@ -384,7 +380,7 @@
     </option>
     <option name="CSS.PSEUDO">
       <value>
-        <option name="FOREGROUND" value="68d2d2" />
+        <option name="FOREGROUND" value="51c5c5" />
         <option name="EFFECT_COLOR" value="2c5e5e" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
@@ -457,7 +453,7 @@
     </option>
     <option name="DEFAULT_CLASS_NAME">
       <value>
-        <option name="FOREGROUND" value="f5de79" />
+        <option name="FOREGROUND" value="e7d175" />
       </value>
     </option>
     <option name="DEFAULT_CLASS_REFERENCE">
@@ -467,7 +463,7 @@
     </option>
     <option name="DEFAULT_COMMA">
       <value>
-        <option name="FOREGROUND" value="89ddff" />
+        <option name="FOREGROUND" value="3b8c8c" />
       </value>
     </option>
     <option name="DEFAULT_CONSTANT">
@@ -501,7 +497,7 @@
     </option>
     <option name="DEFAULT_DOT">
       <value>
-        <option name="FOREGROUND" value="89ddff" />
+        <option name="FOREGROUND" value="3b8c8c" />
       </value>
     </option>
     <option name="DEFAULT_ENTITY">
@@ -511,17 +507,17 @@
     </option>
     <option name="DEFAULT_FUNCTION_CALL">
       <value>
-        <option name="FOREGROUND" value="70c3ef" />
+        <option name="FOREGROUND" value="68caff" />
       </value>
     </option>
     <option name="DEFAULT_FUNCTION_DECLARATION">
       <value>
-        <option name="FOREGROUND" value="70c3ef" />
+        <option name="FOREGROUND" value="68caff" />
       </value>
     </option>
     <option name="DEFAULT_GLOBAL_VARIABLE">
       <value>
-        <option name="FOREGROUND" value="f5de79" />
+        <option name="FOREGROUND" value="e7d175" />
       </value>
     </option>
     <option name="DEFAULT_IDENTIFIER">
@@ -531,17 +527,17 @@
     </option>
     <option name="DEFAULT_INSTANCE_FIELD">
       <value>
-        <option name="FOREGROUND" value="d0d0d0" />
+        <option name="FOREGROUND" value="889b9f" />
       </value>
     </option>
     <option name="DEFAULT_INSTANCE_METHOD">
       <value>
-        <option name="FOREGROUND" value="70c3ef" />
+        <option name="FOREGROUND" value="68caff" />
       </value>
     </option>
     <option name="DEFAULT_INTERFACE_NAME">
       <value>
-        <option name="FOREGROUND" value="94ce90" />
+        <option name="FOREGROUND" value="98d792" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -569,12 +565,12 @@
     </option>
     <option name="DEFAULT_LOCAL_VARIABLE">
       <value>
-        <option name="FOREGROUND" value="c8d6e2" />
+        <option name="FOREGROUND" value="68caff" />
       </value>
     </option>
     <option name="DEFAULT_METADATA">
       <value>
-        <option name="FOREGROUND" value="57b7e8" />
+        <option name="FOREGROUND" value="58abdc" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
@@ -600,7 +596,9 @@
     </option>
     <option name="DEFAULT_PREDEFINED_SYMBOL">
       <value>
-        <option name="FOREGROUND" value="70c3ef" />
+        <option name="FOREGROUND" value="68caff" />
+        <option name="EFFECT_COLOR" value="354f5d" />
+        <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
     <option name="DEFAULT_REASSIGNED_LOCAL_VARIABLE">
@@ -619,24 +617,24 @@
     </option>
     <option name="DEFAULT_SEMICOLON">
       <value>
-        <option name="FOREGROUND" value="68d2d2" />
+        <option name="FOREGROUND" value="3b8c8c" />
       </value>
     </option>
     <option name="DEFAULT_STATIC_FIELD">
       <value>
-        <option name="FOREGROUND" value="97a0b4" />
+        <option name="FOREGROUND" value="818b8f" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
     <option name="DEFAULT_STATIC_METHOD">
       <value>
-        <option name="FOREGROUND" value="70c3ef" />
+        <option name="FOREGROUND" value="68caff" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
     <option name="DEFAULT_STRING">
       <value>
-        <option name="FOREGROUND" value="94ce90" />
+        <option name="FOREGROUND" value="98d792" />
       </value>
     </option>
     <option name="DEFAULT_TAG">
@@ -1003,7 +1001,7 @@
     </option>
     <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="252f3b" />
+        <option name="BACKGROUND" value="222b2d" />
         <option name="ERROR_STRIPE_COLOR" value="4d6168" />
       </value>
     </option>
@@ -1148,7 +1146,7 @@
     </option>
     <option name="JS.CLASS">
       <value>
-        <option name="FOREGROUND" value="f5de79" />
+        <option name="FOREGROUND" value="e7d175" />
         <option name="EFFECT_COLOR" value="55452f" />
         <option name="EFFECT_TYPE" value="4" />
       </value>
@@ -1165,13 +1163,13 @@
     </option>
     <option name="JS.EXPORTED.VARIABLE">
       <value>
-        <option name="FOREGROUND" value="f5de79" />
+        <option name="FOREGROUND" value="e7d175" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
     <option name="JS.GLOBAL_FUNCTION">
       <value>
-        <option name="FOREGROUND" value="70c3ef" />
+        <option name="FOREGROUND" value="68caff" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
@@ -1196,7 +1194,7 @@
     </option>
     <option name="JS.LOCAL_FUNCTION">
       <value>
-        <option name="FOREGROUND" value="70c3ef" />
+        <option name="FOREGROUND" value="68caff" />
         <option name="EFFECT_COLOR" value="47678e" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
@@ -3045,7 +3043,7 @@
     </option>
     <option name="ReSharper.NAMESPACE_IDENTIFIER">
       <value>
-        <option name="FOREGROUND" value="f5de79" />
+        <option name="FOREGROUND" value="e7d175" />
       </value>
     </option>
     <option name="ReSharper.OUTLINED_ENTITY">
@@ -3064,7 +3062,7 @@
     </option>
     <option name="ReSharper.STRUCT_IDENTIFIER">
       <value>
-        <option name="FOREGROUND" value="f5de79" />
+        <option name="FOREGROUND" value="e7d175" />
         <option name="EFFECT_COLOR" value="59452b" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
@@ -3091,13 +3089,13 @@
       <value>
         <option name="FOREGROUND" value="cdd3de" />
         <option name="FONT_TYPE" value="3" />
-        <option name="EFFECT_COLOR" value="698b95" />
+        <option name="EFFECT_COLOR" value="455757" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
     <option name="SASS_MIXIN">
       <value>
-        <option name="FOREGROUND" value="9de0fc" />
+        <option name="FOREGROUND" value="68caff" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -3214,13 +3212,11 @@
     <option name="Static method access" baseAttributes="" />
     <option name="TAB_SELECTED">
       <value>
-        <option name="BACKGROUND" value="1D2E39" />
-        <option name="FOREGROUND" value="ffffff" />
+        <option name="BACKGROUND" value="1d2e39" />
       </value>
     </option>
     <option name="TAB_SELECTED_INACTIVE">
       <value>
-        <option name="FOREGROUND" value="ffffff" />
         <option name="BACKGROUND" value="1d2e39" />
       </value>
     </option>
