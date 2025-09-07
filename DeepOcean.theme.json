@@ -6,7 +6,8 @@
   "ui": {
     "MainToolbar.inactiveBackground": "#091014",
     "*": {
-      "selectionBackground": "#41525b",
+      "selectionBackground": "#324753",
+      "selectionInactiveBackground": "#1C2A32",
       "infoForeground": "#51646e",
       "windowBorder": "#253641",
       "background": "#091014",
@@ -147,8 +148,10 @@
       "secondaryForeground": "#80cbc4"
     },
     "List": {
-      "selectionBackground": "#22343b",
-      "selectionForeground": "#C6CCD3"
+      "selectionBackground": "#324753",
+      "selectionInactiveBackground": "#1C2A32",
+      "selectionForeground": "#C6CCD3",
+      "hoverInactiveBackground": "#f5f5f5"
     },
     "MemoryIndicator": {
       "usedBackground": "#60b3b3",
@@ -344,6 +347,7 @@
       "lightSelectionBackground": "#091014",
       "lightSelectionInactiveBackground": "#091014"
     },
+    "SearchOption.selectedBackground": "#384B50",
     "ActionButton": {
       "foreground": "#ffffff",
       
@@ -422,9 +426,11 @@
       "modifiedItemForeground": "#60b3b3",
       "errorForeground": "#E68680",
       "selectionForeground": "#C6CCD3",
-      "selectionBackground": "#22343b",
-      "selectionInactiveBackground": "#22343b",
-      "hash": "#253641"
+      "selectionBackground": "#324753",
+      "selectionInactiveBackground": "#1C2A32",
+      "hash": "#253641",
+      "hoverBackground": "#131F26",
+      "hoverInactiveBackground": "#131F26"
     },
     "ValidationTooltip": {
       "errorBackground": "#E68680",
@@ -433,15 +439,22 @@
       "warningBorderColor": "#E1AB89"
     },
     "VersionControl": {
-      "Log.Commit": {
-        "currentBranchBackground": "#091014",
-        "unmatchedForeground": "#E68680"
+      "Log": {
+        "Commit": {
+          "currentBranchBackground": "#0F1A1E",
+          "hoveredBackground": "#324753",
+          "unmatchedForeground": "#E68680"
+        }
       },
       "RefLabel": {
         "backgroundBase": "#60b3b3",
         "backgroundBrightness": 0.4
       },
-      "FileHistory.Commit.selectedBranchBackground": "#0D0D40"
+      "FileHistory": {
+        "Commit": {
+          "selectedBranchBackground": "#0F1A1E"
+        }
+      }
     },
     "WelcomeScreen": {
       "Projects.selectionInactiveBackground": "#091014",
