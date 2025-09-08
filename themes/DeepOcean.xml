@@ -392,8 +392,10 @@
     </option>
     <option name="CSS.UNIT">
       <value>
-        <option name="FOREGROUND" value="ff9e60" />
+        <option name="FOREGROUND" value="9b6751" />
         <option name="FONT_TYPE" value="2" />
+        <option name="EFFECT_COLOR" value="3a332f" />
+        <option name="EFFECT_TYPE" value="5" />
       </value>
     </option>
     <option name="CSS.URL" baseAttributes="HTML_ATTRIBUTE_VALUE" />
@@ -596,8 +598,8 @@
     </option>
     <option name="DEFAULT_PREDEFINED_SYMBOL">
       <value>
-        <option name="FOREGROUND" value="68caff" />
-        <option name="EFFECT_COLOR" value="354f5d" />
+        <option name="FOREGROUND" value="51c5c5" />
+        <option name="EFFECT_COLOR" value="2b4d4d" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
@@ -995,7 +997,7 @@
     <option name="HYPERLINK_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="51c5c5" />
-        <option name="EFFECT_COLOR" value="2d7070" />
+        <option name="EFFECT_COLOR" value="42595b" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
@@ -1057,7 +1059,7 @@
     <option name="INACTIVE_HYPERLINK_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="808080" />
-        <option name="EFFECT_COLOR" value="363636" />
+        <option name="EFFECT_COLOR" value="3f4c4d" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
@@ -1182,13 +1184,14 @@
     <option name="JS.INSTANCE_MEMBER_FUNCTION">
       <value>
         <option name="FOREGROUND" value="51c5c5" />
-        <option name="EFFECT_COLOR" value="47678e" />
+        <option name="EFFECT_COLOR" value="2b4d4d" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
     <option name="JS.INSTANCE_MEMBER_VARIABLE">
       <value>
-        <option name="FOREGROUND" value="a9b7c6" />
+        <option name="FOREGROUND" value="818b8f" />
+        <option name="EFFECT_COLOR" value="31363f" />
         <option name="EFFECT_TYPE" value="5" />
       </value>
     </option>
@@ -2964,9 +2967,30 @@
         <option name="EFFECT_TYPE" value="5" />
       </value>
     </option>
+    <option name="ReSharper.CSHARP_EXTENSION_METHOD_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="51c5c5" />
+        <option name="FONT_TYPE" value="2" />
+        <option name="EFFECT_COLOR" value="2b4d4d" />
+        <option name="EFFECT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_FIELD_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="818b8f" />
+        <option name="EFFECT_COLOR" value="31363f" />
+        <option name="EFFECT_TYPE" value="5" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_LOCAL_FUNCTION_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="68caff" />
+        <option name="EFFECT_TYPE" value="1" />
+      </value>
+    </option>
     <option name="ReSharper.CSHARP_METHOD_IDENTIFIER">
       <value>
-        <option name="FOREGROUND" value="70c3ef" />
+        <option name="FOREGROUND" value="68caff" />
         <option name="FONT_TYPE" value="2" />
         <option name="EFFECT_COLOR" value="47678e" />
         <option name="EFFECT_TYPE" value="1" />
@@ -2981,8 +3005,16 @@
     </option>
     <option name="ReSharper.CSHARP_PROPERTY_IDENTIFIER">
       <value>
-        <option name="FOREGROUND" value="97a0b4" />
+        <option name="FOREGROUND" value="818b8f" />
         <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_STATIC_METHOD_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="68caff" />
+        <option name="FONT_TYPE" value="2" />
+        <option name="EFFECT_COLOR" value="47678e" />
+        <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
     <option name="ReSharper.DEBUGGER_EDIT_CONTINUE_UNABLE_TO_APPLY_CHANGES">
