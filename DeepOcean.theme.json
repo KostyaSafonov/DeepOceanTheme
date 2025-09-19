@@ -103,7 +103,10 @@
     "DragAndDrop": {
       "areaForeground": "#C6CCD3",
       "areaBackground": "#101c21",
-      "areaBorderColor": "#80cbc4"
+      "areaBorderColor": "#80cbc4",
+      
+      "borderColor": "#80CBC4",
+      "rowBackground": "#94DFFA35"
     },
     "Editor": {
       "background": "#091014",
@@ -148,10 +151,11 @@
       "secondaryForeground": "#80cbc4"
     },
     "List": {
+      "hoverBackground": "#324753",
       "selectionBackground": "#324753",
       "selectionInactiveBackground": "#1C2A32",
       "selectionForeground": "#C6CCD3",
-      "hoverInactiveBackground": "#f5f5f5"
+      "hoverInactiveBackground": "#222F36"
     },
     "MemoryIndicator": {
       "usedBackground": "#60b3b3",
@@ -175,11 +179,11 @@
     },
     "Notification": {
       "foreground": "#B1B7BE",
-      "background": "#091014",
-      "borderColor": "#80cbc4",
+      "background": "#2C3A41",
+      "borderColor": "#57717D",
       "errorForeground": "#B1B7BE",
-      "errorBackground": "#091014",
-      "errorBorderColor": "#E68680",
+      "errorBackground": "#3A353B",
+      "errorBorderColor": "#8B6969",
       "MoreButton": {
         "background": "#22343b",
         "innerBorderColor": "#253641"
@@ -196,6 +200,9 @@
         "errorBorderColor": "#E68680"
       }
     },
+    "NotificationsToolwindow.Notification.hoverBackground": "#070C0F",
+    "NotificationsToolwindow.newNotification.background": "#142129",
+    "NotificationsToolwindow.newNotification.hoverBackground": "#203139",
     "ParameterInfo": {
       "foreground": "#97a0b4",
       "background": "#091014",

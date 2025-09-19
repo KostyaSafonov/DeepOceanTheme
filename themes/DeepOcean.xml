@@ -14,17 +14,17 @@
   </console-font>
   <option name="CONSOLE_LINE_SPACING" value="0.86" />
   <colors>
-    <option name="ADDED_LINES_COLOR" value="174E26" />
+    <option name="ADDED_LINES_COLOR" value="214F1B" />
     <option name="ANNOTATIONS_COLOR" value="4C4C50" />
+    <option name="BLOCK_TERMINAL_SELECTED_BLOCK_BACKGROUND" value="253136" />
     <option name="CARET_COLOR" value="00B6C4" />
     <option name="CARET_ROW_COLOR" value="0A1318" />
-    <option name="CONSOLE_BACKGROUND_KEY" value="152025" />
-    <option name="DELETED_LINES_COLOR" value="80202B" />
+    <option name="CONSOLE_BACKGROUND_KEY" value="04080A" />
+    <option name="DELETED_LINES_COLOR" value="602A30" />
     <option name="DIFF_SEPARATORS_BACKGROUND" value="22343D" />
     <option name="DIFF_SEPARATORS_TOP_BORDER" value="1B262B" />
     <option name="DIFF_SEPARATOR_WAVE" value="475B64" />
     <option name="DOCUMENTATION_COLOR" value="1F2E38" />
-    <option name="EDITOR_GUTTER_BACKGROUND" value="" />
     <option name="FILESTATUS_ADDED" value="80D8D1" />
     <option name="FILESTATUS_COPIED" value="80D8D1" />
     <option name="FILESTATUS_DELETED" value="808080" />
@@ -45,15 +45,15 @@
     <option name="FILESTATUS_modifiedOutside" value="82AAFF" />
     <option name="GUTTER_BACKGROUND" value="0E1D24" />
     <option name="IGNORED_ADDED_LINES_BORDER_COLOR" value="174E26" />
-    <option name="IGNORED_DELETED_LINES_BORDER_COLOR" value="9C2935" />
-    <option name="IGNORED_MODIFIED_LINES_BORDER_COLOR" value="6C3F26" />
+    <option name="IGNORED_DELETED_LINES_BORDER_COLOR" value="852F2F" />
+    <option name="IGNORED_MODIFIED_LINES_BORDER_COLOR" value="5E4816" />
     <option name="INDENT_GUIDE" value="20323D" />
     <option name="INFORMATION_HINT" value="152025" />
     <option name="LINE_NUMBERS_COLOR" value="364555" />
     <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="607D86" />
     <option name="LOOKUP_COLOR" value="1F2E38" />
     <option name="METHOD_SEPARATORS_COLOR" value="2E3C43" />
-    <option name="MODIFIED_LINES_COLOR" value="5A3625" />
+    <option name="MODIFIED_LINES_COLOR" value="4B440B" />
     <option name="MT_IGNORE.PROJECT_VIEW.IGNORED" value="51646E" />
     <option name="MT_SUPPRESSED" value="EEFFFF" />
     <option name="NOTIFICATION_BACKGROUND" value="3D1A11" />
@@ -99,7 +99,7 @@
     <option name="VCS_ANNOTATIONS_COLOR_5" value="252525" />
     <option name="VISUAL_INDENT_GUIDE" value="485C7B" />
     <option name="WHITESPACES" value="2F4158" />
-    <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="3F4B4B" />
+    <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="303F46" />
   </colors>
   <attributes>
     <option name="ABSTRACT_CLASS_NAME_ATTRIBUTES">
@@ -191,7 +191,9 @@
     </option>
     <option name="BREAKPOINT_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="572e30" />
+        <option name="BACKGROUND" value="211c1c" />
+        <option name="FONT_TYPE" value="1" />
+        <option name="EFFECT_COLOR" value="a64343" />
       </value>
     </option>
     <option name="BROWSEWORDATCARET">
@@ -402,6 +404,7 @@
     <option name="CTRL_CLICKABLE">
       <value>
         <option name="FOREGROUND" value="51c5c5" />
+        <option name="EFFECT_TYPE" value="-1" />
       </value>
     </option>
     <option name="CUSTOM_KEYWORD1_ATTRIBUTES">
@@ -1075,8 +1078,8 @@
     </option>
     <option name="INLAY_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="5b7386" />
-        <option name="BACKGROUND" value="e1c24" />
+        <option name="FOREGROUND" value="445869" />
+        <option name="BACKGROUND" value="80f10" />
       </value>
     </option>
     <option name="INLAY_TEXT_WITHOUT_BACKGROUND">
@@ -1087,8 +1090,8 @@
     </option>
     <option name="INLINE_PARAMETER_HINT">
       <value>
-        <option name="FOREGROUND" value="5b7386" />
-        <option name="BACKGROUND" value="b161d" />
+        <option name="FOREGROUND" value="445869" />
+        <option name="BACKGROUND" value="80f10" />
       </value>
     </option>
     <option name="INLINE_PARAMETER_HINT_CURRENT">
@@ -2638,6 +2641,13 @@
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
+    <option name="PY.LOCAL_VARIABLE">
+      <value>
+        <option name="FOREGROUND" value="818b8f" />
+        <option name="EFFECT_COLOR" value="32363f" />
+        <option name="EFFECT_TYPE" value="5" />
+      </value>
+    </option>
     <option name="PY.METHOD_CALL">
       <value>
         <option name="FOREGROUND" value="85c3f4" />
@@ -2918,6 +2928,23 @@
     <option name="ReSharper.BRACE_OUTLINE">
       <value />
     </option>
+    <option name="ReSharper.CPP_BUILTIN_TYPE_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="ff787d" />
+      </value>
+    </option>
+    <option name="ReSharper.CPP_CONCEPT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="cdd3de" />
+      </value>
+    </option>
+    <option name="ReSharper.CPP_CONTROL_TRANSFER_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="f16e75" />
+        <option name="EFFECT_COLOR" value="563737" />
+        <option name="EFFECT_TYPE" value="5" />
+      </value>
+    </option>
     <option name="ReSharper.CPP_DEPENDENT_NAME_IDENTIFIER">
       <value>
         <option name="FOREGROUND" value="ff9e60" />
@@ -2931,13 +2958,35 @@
     </option>
     <option name="ReSharper.CPP_ENUM_ENUMERATOR_IDENTIFIER">
       <value>
-        <option name="FOREGROUND" value="80d8d1" />
+        <option name="FOREGROUND" value="51c5c5" />
+      </value>
+    </option>
+    <option name="ReSharper.CPP_GLOBAL_VARIABLE_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="cdd3de" />
+      </value>
+    </option>
+    <option name="ReSharper.CPP_LOCAL_VARIABLE_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="cdd3de" />
       </value>
     </option>
     <option name="ReSharper.CPP_PREPROCESSOR_MACRO_IDENTIFIER">
       <value>
-        <option name="FOREGROUND" value="efaeef" />
+        <option name="FOREGROUND" value="d7ba52" />
         <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="ReSharper.CPP_PREPROCESSOR_MACRO_PARAMETER_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="818b8f" />
+        <option name="EFFECT_COLOR" value="31363f" />
+        <option name="EFFECT_TYPE" value="5" />
+      </value>
+    </option>
+    <option name="ReSharper.CPP_UE4_REFLECTION_SPECIFIER_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="cdd3de" />
       </value>
     </option>
     <option name="ReSharper.CSHARP_ATTRIBUTE_IDENTIFIER">
