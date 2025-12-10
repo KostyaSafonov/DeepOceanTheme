@@ -118,6 +118,8 @@
       "imageBorderColor": "#1a2d34"
     },
     "HelpBrowser.HelpBrowserMessage.Snippet.border": "#1a2d34",
+    "HelpBrowser.UserMessage.background": "#324753",
+    "TitlePane.inactiveBackground": "#19262d",
     "ParameterInfo.lineSeparatorColor": "#1a2d34",
     "Popup.inactiveBorderColor": "#1a2d34",
     "PresentationAssistant.Pale.Popup.border": "#1a2d34",
