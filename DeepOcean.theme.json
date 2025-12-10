@@ -3,19 +3,20 @@
   "dark": true,
   "author": "Kostya Safonov",
   "editorScheme": "/themes/DeepOcean.xml",
+  "parentTheme": "Islands Dark",
   "ui": {
     "MainToolbar.inactiveBackground": "#091014",
     "*": {
       "selectionBackground": "#324753",
       "selectionInactiveBackground": "#1C2A32",
       "infoForeground": "#51646e",
-      "windowBorder": "#253641",
+      "windowBorder": "#1a2d34",
       "background": "#091014",
       "foreground": "#C6CCD3"
     },
     "Borders": {
-      "color": "#253641",
-      "ContrastBorderColor": "#253641"
+      "color": "#354751",
+      "ContrastBorderColor": "#1a2d34"
     },
     "Button": {
       "foreground": "#B1B7BE",
@@ -72,7 +73,7 @@
       "background": "#E68680"
     },
     "ComboPopup": {
-      "border": "1,1,1,1,253641"
+      "border": "1,1,1,1,1a2d34"
     },
     "Component": {
       "background": "#091014",
@@ -88,7 +89,7 @@
       "foreground": "#C6CCD3"
     },
     "DebuggerPopup": {
-      "borderColor": "#253641"
+      "borderColor": "#1a2d34"
     },
     "DefaultTabs": {
       "selectedForeground": "#ffffff",
@@ -113,9 +114,86 @@
       "foreground": "#B1B7BE",
       "shortcutForeground": "#80cbc4"
     },
+    "GotItTooltip": {
+      "imageBorderColor": "#1a2d34"
+    },
+    "HelpBrowser.HelpBrowserMessage.Snippet.border": "#1a2d34",
+    "ParameterInfo.lineSeparatorColor": "#1a2d34",
+    "Popup.inactiveBorderColor": "#1a2d34",
+    "PresentationAssistant.Pale.Popup.border": "#1a2d34",
+    "TipOfTheDay.Image.borderColor": "#1a2d34",
+
+    "BookmarkMnemonicAssigned.borderColor": "#1a2d34",
+    "BookmarkMnemonicAvailable.borderColor": "#1a2d34",
+    "BookmarkMnemonicCurrent.borderColor": "#1a2d34",
+    "Borders.ContrastBorderColor": "#1a2d34",
+    "Editor.Toolbar.borderColor": "#1a2d34",
+    "EditorTabs.underTabsBorderColor": "#1a2d34",
+    "InternalFrame.borderColor": "#1a2d34",
+    "MainWindow.Tab.borderColor": "#1a2d34",
+    "MenuBar.borderColor": "#1a2d34",
+    "Plugins.borderColor": "#1a2d34",
+    "Popup.Advertiser.borderColor": "#1a2d34",
+    "Popup.Toolbar.borderColor": "#1a2d34",
+    "ToolBar.borderColor": "#1a2d34",
+    "ToolWindow.borderColor": "#1a2d34",
+    "ToolWindow.Header.borderColor": "#1a2d34",
+    "TrialWidget.Progress.borderColor": "#1a2d34",
+    "UIDesigner.Activity.borderColor": "#1a2d34",
+    "UIDesigner.Connector.borderColor": "#1a2d34",
+    "UIDesigner.Placeholder.borderColor": "#1a2d34",
+    
+    "Button.Split.default.separatorColor": "#1a2d34",
+    "Code.Block.borderColor": "#1a2d34",
+    "Code.Block.EditorPane.borderColor": "#1a2d34",
+    "ColorPalette.BorderLight": "#1a2d34",
+    "ColorPalette.PopupBorder": "#1a2d34",
+    "ColorPalette.TooltipBorder": "#1a2d34",
+    "Editor.ToolTip.border": "#1a2d34",
+    "Group.separatorColor": "#1a2d34",
+    "LicenseDialog.LicenseList.separatorColor": "#1a2d34",
+    "LicenseDialog.LicenseServer.separatorColor": "#1a2d34",
+    "LicenseDialog.separatorColor": "#1a2d34",
+    "MainToolbar.separatorColor": "#1a2d34",
+    "Menu.borderColor": "#1a2d34",
+    "Menu.separatorColor": "#1a2d34",
+    "Notification.borderColor": "#1a2d34",
+    "Notification.WelcomeScreen.separatorColor": "#1a2d34",
+    "Popup.borderColor": "#1a2d34",
+    "SearchEverywhere.List.separatorColor": "#1a2d34",
+    "Separator.separatorColor": "#1a2d34",
+    "TableHeader.separatorColor": "#1a2d34",
+    "Toolbar.borderColor": "#1a2d34",
+    "ToolBar.separatorColor": "#1a2d34",
+    "ToolTip.borderColor": "#1a2d34",
+    "ToolWindow.Stripe.DragAndDrop.separatorColor": "#1a2d34",
+    "Island.borderColor": "#1a2d34",
+
+    "Button.disabledBorderColor": "#1a2d34",
+    "EditorTabs.inactiveUnderlinedTabBorderColor": "#1a2d34",
+    "Notification.MoreButton.innerBorderColor": "#1a2d34",
+    "Notification.ToolWindow.informativeBorderColor": "#1a2d34",
+    "VersionControl.MarkerPopup.borderColor": "#1a2d34",
+
+    "SpeedSearch.borderColor": "#354751",
+    "SearchEverywhere.SearchField.borderColor": "#354751",
+    "UIDesigner.Component.borderColor": "#354751",
+    "ColorPalette.ComponentBorder": "#354751",
+    "Component.borderColor": "#354751",
+    "Component.disabledBorderColor": "#354751",
+
+    "ActionButton.focusedBorderColor": "#6AA9AC",
+    "Button.default.endBorderColor": "#6AA9AC",
+    "Button.default.startBorderColor": "#6AA9AC",
+    "DragAndDrop.borderColor": "#6AA9AC",
+    "WelcomeScreen.Projects.actions.selectionBorderColor": "#6AA9AC",
+
+    "ColorPalette.Blue6": "#6AA9AC",
+    
     "EditorPane": {
       "inactiveBackground": "#091014",
-      "background": "#091014"
+      "background": "#091014",
+      "splitBorder": "#1a2d34"
     },
     "PluginDetailsPageComponent": {
       "background": "#E68680",
@@ -129,8 +207,13 @@
       "inactiveUnderlineColor": "#80cbc4",
       "underlineHeight": 2,
       "underlinedTabForeground": "#C6CCD3",
-      "underlinedTabBackground": "#091014",
-      "inactiveColoredFileBackground": "#091014"
+      "hoverBackground": "#243239",
+      "inactiveUnderlinedTabBackground": "#1c2a32",
+      "inactiveColoredFileBackground": "#091014",
+      "inactiveUnderlinedTabBorderColor": "#1c2a32",
+      
+      "underlinedBorderColor": "#485D68",
+      "underlinedTabBackground": "#324753"
     },
     "FileColor": {
       "Yellow": "#D8EBA120",
@@ -141,7 +224,7 @@
       "Rose": "#DEA6B620"
     },
     "InplaceRefactoringPopup": {
-      "borderColor": "#253641"
+      "borderColor": "#1a2d34"
     },
     "Link": {
       "activeForeground": "#80cbc4",
@@ -165,17 +248,17 @@
       "selectionForeground": "#C6CCD3",
       "acceleratorSelectionForeground": "#80cbc4",
       "acceleratorForeground": "#B1B7BE",
-      "borderColor": "#253641",
-      "separatorColor": "#253641",
+      "borderColor": "#1a2d34",
+      "separatorColor": "#1a2d34",
       "disabledBackground": "#091014",
       "disabledForeground": "#6A7175"
     },
     "MenuBar": {
-      "borderColor": "#253641",
+      "borderColor": "#1a2d34",
       "disabledBackground": "#091014"
     },
     "NavBar": {
-      "borderColor": "#253641"
+      "borderColor": "#1a2d34"
     },
     "Notification": {
       "foreground": "#B1B7BE",
@@ -186,7 +269,7 @@
       "errorBorderColor": "#8B6969",
       "MoreButton": {
         "background": "#22343b",
-        "innerBorderColor": "#253641"
+        "innerBorderColor": "#1a2d34"
       },
       "ToolWindow": {
         "informativeForeground": "#B1B7BE",
@@ -208,7 +291,7 @@
       "background": "#091014",
       "currentOverloadBackground": "#293c49",
       "currentParameterForeground": "#97a0b4",
-      "borderColor": "#253641"
+      "borderColor": "#1a2d34"
     },
     "Plugins": {
       "tagBackground": "#80cbc4",
@@ -221,7 +304,7 @@
         "hoverBackground": "#091014"
       },
       "SearchField": {
-        "borderColor": "#253641"
+        "borderColor": "#354751"
       },
       "SectionHeader": {
         "background": "#091014"
@@ -237,16 +320,16 @@
       }
     },
     "Separator": {
-      "separatorColor": "#253641"
+      "separatorColor": "#1a2d34"
     },
     "Popup": {
       "paintBorder": true,
-      "borderColor": "#253641",
-      "innerBorderColor": "#253641",
-      "inactiveBorderColor": "#253641",
-      "separatorForeground": "#253641",
+      "borderColor": "#1a2d34",
+      "innerBorderColor": "#1a2d34",
+      "inactiveBorderColor": "#1a2d34",
+      "separatorForeground": "#1a2d34",
       "Toolbar": {
-        "borderColor": "#253641"
+        "borderColor": "#1a2d34"
       },
       "Header": {
         "activeBackground": "#091014",
@@ -254,7 +337,7 @@
       },
       "Advertiser": {
         "background": "#091014",
-        "borderColor": "#253641",
+        "borderColor": "#1a2d34",
         "borderInsets": "3,8,5,0"
       }
     },
@@ -313,7 +396,7 @@
       "SearchField": {
         "infoForeground": "#B1B7BE",
         "background": "#091014",
-        "borderColor": "#253641"
+        "borderColor": "#354751"
       },
       "Advertiser": {
         "background": "#091014",
@@ -324,7 +407,7 @@
       "startBackground": "#80cbc4",
       "endBackground": "#80cbc4"
     },
-    "StatusBar.borderColor": "#253641",
+    "StatusBar.borderColor": "#1a2d34",
     "TabbedPane": {
       "foreground": "#C6CCD3",
       "background": "#091014",
@@ -339,16 +422,16 @@
       "cellBorder": "5,0,5,0",
       "foreground": "#C6CCD3",
       "background": "#091014",
-      "bottomSeparatorColor": "#253641",
-      "separatorColor": "#253641"
+      "bottomSeparatorColor": "#1a2d34",
+      "separatorColor": "#1a2d34"
     },
     "Table": {
       "foreground": "#C6CCD3",
-      "gridColor": "#253641",
-      "dropLineColor": "#253641",
-      "dropLineShortColor": "#253641",
-      "sortIconColor": "#80cbc4",
-      "stripeColor": "#253641",
+      "gridColor": "#1a2d34",
+      "dropLineColor": "#1a2d34",
+      "dropLineShortColor": "#1a2d34",
+      "sortIconColor": "#1a2d34",
+      "stripeColor": "#1a2d34",
       "lightSelectionForeground": "#C6CCD3",
       "lightSelectionInactiveForeground": "#B1B7BE",
       "lightSelectionBackground": "#091014",
@@ -378,11 +461,13 @@
     },
     "TextArea": {
       "background": "#091014",
-      "foreground": "#C6CCD3"
+      "foreground": "#C6CCD3",
+      "borderColor": "#354751"
     },
     "TextField": {
       "background": "#091014",
-      "foreground": "#C6CCD3"
+      "foreground": "#C6CCD3",
+      "borderColor": "#354751"
     },
     "ToggleButton": {
       "background": "#091014",
@@ -401,11 +486,11 @@
       "foreground": "#C6CCD3",
       "background": "#091014",
       "Actions.background": "#091014",
-      "separatorColor": "#253641"
+      "separatorColor": "#1a2d34"
     },
     "ToolWindow": {
       "Header": {
-        "borderColor": "#253641",
+        "borderColor": "#1a2d34",
         "background": "#091014",
         "inactiveBackground": "#091014"
       },
@@ -465,9 +550,9 @@
     },
     "WelcomeScreen": {
       "Projects.selectionInactiveBackground": "#091014",
-      "separatorColor": "#253641"
+      "separatorColor": "#1a2d34"
     },
-    "Window.border": "1,1,1,1,253641",
+    "Window.border": "1,1,1,1,1a2d34",
     "InplaceButton": {
       "hoverBackground": "#ff0000",
       "pressedBackground": "#00ff00",
